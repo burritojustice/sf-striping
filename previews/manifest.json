@@ -1378,7 +1378,7 @@
 },
 "eaecb5b6d2ca": {
 "path": "Striping Drawings/02_Numbered_Street/15th st/15th St_STR-7948 (Dolores St to South Van Ness Ave).pdf",
-"modified": "2026-11-19T07:31:02+00:00",
+"modified": "2026-11-24T07:30:35+00:00",
 "w": 1000,
 "h": 647,
 "hi": 3000,
@@ -4618,21 +4618,21 @@
 },
 "8a04d9525316": {
 "path": "Striping Drawings/C_Streets/Corbett Ave/Corbett Ave_STR-8495 (Portola Dr to Copper Aly).pdf",
-"modified": "2026-06-26T06:30:35+00:00",
+"modified": "2026-11-25T07:30:54+00:00",
 "w": 1000,
-"h": 668,
+"h": 647,
 "hi": 3000,
 "hi_w": 3000,
-"hi_h": 2004
+"hi_h": 1941
 },
 "8d53548e139d": {
 "path": "Striping Drawings/C_Streets/Corbett Ave/Corbett Ave_STR-8495.1 (Copper Aly to Mars St).pdf",
-"modified": "2026-04-23T06:30:36+00:00",
+"modified": "2026-11-25T07:30:54+00:00",
 "w": 1000,
-"h": 669,
+"h": 647,
 "hi": 3000,
 "hi_w": 3000,
-"hi_h": 2006
+"hi_h": 1941
 },
 "11294568f46d": {
 "path": "Striping Drawings/C_Streets/Corbett Ave/Corbett Ave_STR-8495.2 (Mars St to 17th St)r0.pdf",
@@ -5507,15 +5507,6 @@
 "hi_w": 3000,
 "hi_h": 1941
 },
-"302a1b24262c": {
-"path": "Striping Drawings/E_Streets/Eureka St/Eureka St_STR-8277 (23rd St to 18th St)r1.pdf",
-"modified": "2026-04-15T06:30:20+00:00",
-"w": 1000,
-"h": 647,
-"hi": 3000,
-"hi_w": 3000,
-"hi_h": 1941
-},
 "fdf45c9e0a81": {
 "path": "Striping Drawings/E_Streets/Eureka St/Eureka St_STR-8277.1 (18th St to 17th St)R.pdf",
 "modified": "2026-03-19T06:30:27+00:00",
@@ -5950,7 +5941,7 @@
 },
 "d5e61951b7c3": {
 "path": "Striping Drawings/F_Streets/Francisco St/Francisco St_Str-8144.1 (Stockton St to Montgomery St).pdf",
-"modified": "2026-03-05T07:30:37+00:00",
+"modified": "2026-11-24T07:30:35+00:00",
 "w": 1000,
 "h": 647,
 "hi": 3000,
@@ -11681,15 +11672,6 @@
 "hi_w": 3000,
 "hi_h": 1941
 },
-"95d720db3f87": {
-"path": "Striping Drawings/R_Streets/Rousseau St/Rousseau St_STR-8231 (Alemany Blvd to San Jose Ave).pdf",
-"modified": "2026-11-20T07:30:44+00:00",
-"w": 1000,
-"h": 647,
-"hi": 3000,
-"hi_w": 3000,
-"hi_h": 1941
-},
 "7a094aeeea86": {
 "path": "Striping Drawings/R_Streets/Russia Ave/Russia Ave_Str-8306 (Mission St to Munich St) Excelsior Neighborhood.pdf",
 "modified": "2025-08-02T06:30:50+00:00",
@@ -12115,7 +12097,7 @@
 },
 "a759a96e363f": {
 "path": "Striping Drawings/S_Streets/Santa Ynez Ave/Santa Ynez Ave_STR-8108 (Ocean Ave to San Jose Ave).pdf",
-"modified": "2026-11-21T07:31:17+00:00",
+"modified": "2026-11-24T07:30:35+00:00",
 "w": 1000,
 "h": 647,
 "hi": 3000,
@@ -14138,15 +14120,6 @@
 "hi_w": 3000,
 "hi_h": 1941
 },
-"c7cb627b68b4": {
-"path": "Striping Drawings/G_Streets/Golden Gate Ave/2_Golden Gate Ave_Str-7630.1 (Tamalpais Ter to Divisadero St).pdf",
-"modified": "2026-11-17T07:30:37+00:00",
-"w": 1000,
-"h": 647,
-"hi": 3000,
-"hi_w": 3000,
-"hi_h": 1941
-},
 "97966264c13a": {
 "path": "Striping Drawings/H_Streets/Hampshire St/Hampshire St_STR-8175 (Peralta Ave to 22nd St)r7.pdf",
 "modified": "2026-10-20T06:30:26+00:00",
@@ -14213,15 +14186,6 @@
 "214eac06d5d3": {
 "path": "Striping Drawings/H_Streets/Hyde St/Hyde st_Str-8112.3 (Filbert St to Jefferson St).pdf",
 "modified": "2026-10-31T06:31:25+00:00",
-"w": 1000,
-"h": 647,
-"hi": 3000,
-"hi_w": 3000,
-"hi_h": 1941
-},
-"5a68d0485fbc": {
-"path": "Striping Drawings/S_Streets/Steiner st/Steiner St_Str-7897(Duboce St to Hayes St)r6.pdf",
-"modified": "2026-10-27T06:30:52+00:00",
 "w": 1000,
 "h": 647,
 "hi": 3000,
@@ -14345,15 +14309,6 @@
 "hi_w": 3000,
 "hi_h": 1941
 },
-"d0598a4533e6": {
-"path": "Striping Drawings/O_Streets/Ocean Ave/Ocean Ave Str-7656.6 (Cayuga Ave to Mission St)r9.pdf",
-"modified": "2026-11-04T07:30:27+00:00",
-"w": 1000,
-"h": 647,
-"hi": 3000,
-"hi_w": 3000,
-"hi_h": 1941
-},
 "2f6fc70a62f3": {
 "path": "Striping Drawings/P_Streets/Polk St/Polk St_Str-8117.3 (Filbert St to Beach St).pdf",
 "modified": "2026-11-03T07:30:43+00:00",
@@ -14416,15 +14371,6 @@
 "hi": 3000,
 "hi_w": 3000,
 "hi_h": 1941
-},
-"471bab2835dd": {
-"path": "Striping Drawings/F_Streets/Fillmore St/Fillmore st_str-4072 (Chestnut St to Clay St).pdf",
-"modified": "2026-11-10T07:33:29+00:00",
-"w": 1000,
-"h": 649,
-"hi": 3000,
-"hi_w": 3000,
-"hi_h": 1946
 },
 "6acff317f91f": {
 "path": "Striping Drawings/P_Streets/Persia St/Persia Ave_STR-8141 (Ocean Ave to Munich St).pdf",
@@ -14491,12 +14437,12 @@
 },
 "dfb63bbe8a3e": {
 "path": "Striping Drawings/F_Streets/Fulton St/10-Fulton St_str-2243.6 (Scott St to Gough St).pdf",
-"modified": "2026-11-18T07:30:28+00:00",
+"modified": "2026-11-24T07:30:35+00:00",
 "w": 1000,
-"h": 668,
+"h": 665,
 "hi": 3000,
 "hi_w": 3000,
-"hi_h": 2003
+"hi_h": 1995
 },
 "a5c7220f96a4": {
 "path": "Striping Drawings/G_Streets/Green st/Parking Stalls_Green st_Str-2232 (Kearny to Montgomery ) See Juan Hernandez 2026-11-16.pdf",
@@ -14573,6 +14519,60 @@
 "b31bdc542b2d": {
 "path": "Striping Drawings/P_Streets/Polk St/Polk St_Str-8117.2 (Sacramento St to Filbert St)r7.pdf",
 "modified": "2026-11-20T07:30:44+00:00",
+"w": 1000,
+"h": 647,
+"hi": 3000,
+"hi_w": 3000,
+"hi_h": 1941
+},
+"665dc612a360": {
+"path": "Striping Drawings/E_Streets/Eureka St/Eureka St_STR-8277 (23rd St to 18th St).pdf",
+"modified": "2026-11-25T07:30:53+00:00",
+"w": 1000,
+"h": 647,
+"hi": 3000,
+"hi_w": 3000,
+"hi_h": 1941
+},
+"20f0115ad429": {
+"path": "Striping Drawings/F_Streets/Fillmore St/Fillmore st_str-4072 (Chestnut St to Clay St) See Daniel Mackowski.pdf",
+"modified": "2026-11-24T07:30:35+00:00",
+"w": 1000,
+"h": 649,
+"hi": 3000,
+"hi_w": 3000,
+"hi_h": 1946
+},
+"cb433667bc5a": {
+"path": "Striping Drawings/G_Streets/Golden Gate Ave/2_Golden Gate Ave_Str-7630.1 (Tamalpais Ter to Divisadero St)R21.pdf",
+"modified": "2026-11-24T07:30:35+00:00",
+"w": 1000,
+"h": 647,
+"hi": 3000,
+"hi_w": 3000,
+"hi_h": 1941
+},
+"3a4959f4cdb1": {
+"path": "Striping Drawings/O_Streets/Ocean Ave/Ocean Ave Str-7656.6 (Cayuga Ave to Mission St).pdf",
+"modified": "2026-11-25T07:30:53+00:00",
+"w": 1000,
+"h": 647,
+"hi": 3000,
+"hi_w": 3000,
+"hi_h": 1941
+},
+"5ce3c889bf5d": {
+"path": "Striping Drawings/R_Streets/Rousseau St/Rousseau St_STR-8231 (Alemany Blvd to San Jose Ave)r6.pdf",
+"modified": "2026-11-26T07:30:40+00:00",
+"w": 1000,
+"h": 647,
+"hi": 3000,
+"hi_w": 3000,
+"hi_h": 1941
+},
+"8071453a5330": {
+"path": "Striping Drawings/S_Streets/Steiner st/Steiner St_Str-7897 (Duboce St to Hayes St)r6.pdf",
+"modified": "2026-11-26T07:30:40+00:00",
 "w": 1000,
 "h": 647,
 "hi": 3000,
