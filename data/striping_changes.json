@@ -963,5 +963,184 @@
     "now": "2026-11-24T07:30:35+00:00"
    }
   ]
+ },
+ {
+  "run": "2026-12-08T03:00:22+00:00",
+  "added": [
+   "Striping Drawings/F_Streets/Fillmore St/Fillmore St_Str-8510.1 (Fulton St to Geary Blvd).pdf",
+   "Striping Drawings/F_Streets/Fillmore St/Fillmore St_Str-8510.2 (Geary Blvd to Washington St).pdf",
+   "Striping Drawings/F_Streets/Fillmore St/Fillmore St_Str-8510.3 (Washington St to Moulton St).pdf",
+   "Striping Drawings/F_Streets/Fillmore St/Fillmore St_Str-8510.4 (Moulton St to Marina Blvd) Rev0.pdf"
+  ],
+  "removed": [],
+  "renamed": [
+   {
+    "id": "7710.1",
+    "from": [
+     "Striping Drawings/02_Numbered_Street/13th St/13th St_Str-7710.1 (Folsom St to Bryant St)rev12.pdf"
+    ],
+    "to": "Striping Drawings/02_Numbered_Street/13th St/13th St_Str-7710.1 (Folsom St to Bryant St).pdf"
+   },
+   {
+    "id": "6619",
+    "from": [
+     "Striping Drawings/B_Streets/Beach st/Beach st_str-6619 (Baker to Buchanan)r8_see Laura Stonehill 2026-11-19.pdf"
+    ],
+    "to": "Striping Drawings/B_Streets/Beach st/Beach st_str-6619 (Baker St to Buchanan St).pdf"
+   },
+   {
+    "id": "8552",
+    "from": [
+     "Striping Drawings/B_Streets/Bemis St/Bemis St_STR-8552 (Castro St to Miguel St) rev0.pdf"
+    ],
+    "to": "Striping Drawings/B_Streets/Bemis St/Bemis St_STR-8552 (Castro St to Miguel St).pdf"
+   },
+   {
+    "id": "8196.1",
+    "from": [
+     "Striping Drawings/C_Streets/Cayuga Ave/Cayuga Ave_STR-8196.1 (Navajo Ave to San Juan Ave).pdf"
+    ],
+    "to": "Striping Drawings/C_Streets/Cayuga Ave/Cayuga Ave_STR-8196.1 (Navajo Ave to San Juan Ave)r2.pdf"
+   },
+   {
+    "id": "7879.4",
+    "from": [
+     "Striping Drawings/D_Streets/Divisadero st/6_Divisadero St_Str-7879.4 (Filbert St to Marina Blvd)r9.pdf"
+    ],
+    "to": "Striping Drawings/D_Streets/Divisadero st/6_Divisadero St_Str-7879.4 (Filbert St to Marina Blvd).pdf"
+   },
+   {
+    "id": "8386",
+    "from": [
+     "Striping Drawings/F_Streets/Fair Oaks St/Fair Oaks St_Str-8386 (26th St to 21st St)r3.pdf"
+    ],
+    "to": "Striping Drawings/F_Streets/Fair Oaks St/Fair Oaks St_Str-8386 (26th St to 21st St).pdf"
+   },
+   {
+    "id": "8183",
+    "from": [
+     "Striping Drawings/F_Streets/Foerster St at Teresita Blvd/Foerster St_Str-8183 (Judson Ave to Mangels Ave)r8.pdf"
+    ],
+    "to": "Striping Drawings/F_Streets/Foerster St at Teresita Blvd/Foerster St_Str-8183 (Judson Ave to Mangels Ave).pdf"
+   },
+   {
+    "id": "7630.2",
+    "from": [
+     "Striping Drawings/G_Streets/Golden Gate Ave/3_Golden Gate Ave_Str-7630.2 (Divisadero St to Buchanan St).pdf"
+    ],
+    "to": "Striping Drawings/G_Streets/Golden Gate Ave/3_Golden Gate Ave_Str-7630.2 (Divisadero St to Buchanan St)r11.pdf"
+   },
+   {
+    "id": "7856.2",
+    "from": [
+     "Striping Drawings/G_Streets/Great Highway/Great Highway_Str- 7856.2 (Skyline Blvd to Sloat Blvd)r3.pdf"
+    ],
+    "to": "Striping Drawings/G_Streets/Great Highway/Great Highway_Str- 7856.2 (Skyline Blvd to Sloat Blvd).pdf"
+   },
+   {
+    "id": "8117.2",
+    "from": [
+     "Striping Drawings/P_Streets/Polk St/Polk St_Str-8117.2 (Sacramento St to Filbert St)r7.pdf"
+    ],
+    "to": "Striping Drawings/P_Streets/Polk St/Polk St_Str-8117.2 (Sacramento St to Filbert St).pdf"
+   },
+   {
+    "id": "7897",
+    "from": [
+     "Striping Drawings/S_Streets/Steiner st/Steiner St_Str-7897 (Duboce St to Hayes St)r6.pdf"
+    ],
+    "to": "Striping Drawings/S_Streets/Steiner st/Steiner St_Str-7897(Duboce St to Hayes St).pdf"
+   },
+   {
+    "id": "7897.1",
+    "from": [
+     "Striping Drawings/S_Streets/Steiner st/Steiner St_Str-7897.1 (Hayes St to Ellis St)r11.pdf"
+    ],
+    "to": "Striping Drawings/S_Streets/Steiner st/Steiner St_Str-7897.1 (Hayes St to Ellis St).pdf"
+   },
+   {
+    "id": "7897.4",
+    "from": [
+     "Striping Drawings/S_Streets/Steiner st/Steiner st_Str-7897.4 (Vallejo St to Chestnut St)r2.pdf"
+    ],
+    "to": "Striping Drawings/S_Streets/Steiner st/Steiner st_Str-7897.4 (Vallejo St to Chestnut St).pdf"
+   },
+   {
+    "id": "6310",
+    "from": [
+     "Striping Drawings/U_Streets/Ulloa st/Ulloa St_Str-6310 (west Of 33rd Ave-45deg parking).pdf"
+    ],
+    "to": "Striping Drawings/U_Streets/Ulloa st/Ulloa St_Str-6310 (west Of 33rd Ave-60deg parking).pdf"
+   },
+   {
+    "id": "7979.1",
+    "from": [
+     "Striping Drawings/W_Streets/Waller st/Waller St_Str-7979.1 (Broderick St to Fillmore St).pdf"
+    ],
+    "to": "Striping Drawings/W_Streets/Waller st/Waller St_Str-7979.1 (Broderick St to Fillmore St)r5.pdf"
+   }
+  ],
+  "updated": [
+   {
+    "path": "Striping Drawings/01_Numbered_Avenue/17th Ave/17th Ave_STR-7862.3 (Lawton St to Lincoln Way).pdf",
+    "was": "2026-09-04T06:30:27+00:00",
+    "now": "2026-12-03T07:30:39+00:00"
+   },
+   {
+    "path": "Striping Drawings/02_Numbered_Street/25th St/25th St_STR-8143.4 (Vermont St to Mississippi St).pdf",
+    "was": "2026-05-27T06:30:27+00:00",
+    "now": "2026-12-05T07:34:01+00:00"
+   },
+   {
+    "path": "Striping Drawings/B_Streets/Buena Vista Ave/Buena Vista Ave East_Str-8061.1 (Upper Terrace to Haight St).pdf",
+    "was": "2025-10-31T06:30:39+00:00",
+    "now": "2026-12-02T07:30:35+00:00"
+   },
+   {
+    "path": "Striping Drawings/D_Streets/De Haro st/De Haro_Str-6124 (Mariposa St to 22nd St) see Eliane Tran 2024-05-09.pdf",
+    "was": "2024-08-15T21:37:31+00:00",
+    "now": "2026-12-04T07:30:36+00:00"
+   },
+   {
+    "path": "Striping Drawings/D_Streets/De Haro st/De Haro_Str-6838 (Mariposa St to Division St) See Westley Miles 2021-12-22.pdf",
+    "was": "2026-11-18T07:30:28+00:00",
+    "now": "2026-12-01T07:30:29+00:00"
+   },
+   {
+    "path": "Striping Drawings/D_Streets/Diamond St/Diamond St_Str-8085 (22nd St to 17th St).pdf",
+    "was": "2026-07-10T06:30:31+00:00",
+    "now": "2026-12-02T07:30:35+00:00"
+   },
+   {
+    "path": "Striping Drawings/D_Streets/Diamond St/Diamond St_Str-8159 (Monterey St to Chenery St)R.pdf",
+    "was": "2025-09-03T06:30:38+00:00",
+    "now": "2026-12-04T07:30:35+00:00"
+   },
+   {
+    "path": "Striping Drawings/F_Streets/Fulton St/10-Fulton St_str-2243.6 (Scott St to Gough St).pdf",
+    "was": "2026-11-24T07:30:35+00:00",
+    "now": "2026-12-03T07:30:40+00:00"
+   },
+   {
+    "path": "Striping Drawings/M_Streets/Monterey blvd/Monterey Blvd_STR-7861.3 (Ridgewood Ave to Congo St).pdf",
+    "was": "2026-01-07T07:30:27+00:00",
+    "now": "2026-12-05T07:34:01+00:00"
+   },
+   {
+    "path": "Striping Drawings/N_Streets/Newhall st/Newhall St_STR-8421 (Galvez Ave to Jennings St).pdf",
+    "was": "2026-02-03T07:30:35+00:00",
+    "now": "2026-12-03T07:30:39+00:00"
+   },
+   {
+    "path": "Striping Drawings/P_Streets/Pennsylvania Ave/Pennsylvania st_str-8020 (Ceasar Chavez St to 22nd st).pdf",
+    "was": "2024-08-15T21:37:19+00:00",
+    "now": "2026-12-05T07:34:01+00:00"
+   },
+   {
+    "path": "Striping Drawings/P_Streets/Polk St/Polk St_Str-8117.3 (Filbert St to Beach St).pdf",
+    "was": "2026-11-03T07:30:43+00:00",
+    "now": "2026-12-02T07:30:35+00:00"
+   }
+  ]
  }
 ]
